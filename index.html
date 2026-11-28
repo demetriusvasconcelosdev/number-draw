@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Numbers</title>
+  <main>
+    <header><b>◈　Numbers</b><small>Sorteador</small></header>
+    <small>A sorte em números</small>
+    <h1>Sortear números</h1>
+    <form>
+      <div class="grid">
+        <label
+          >Quantidade<input
+            required
+            type="number"
+            name="count"
+            value="3"
+            min="1"
+            max="500" /></label
+        ><label
+          >De<input
+            required
+            type="number"
+            name="min"
+            value="1"
+            min="-1000000"
+            max="1000000" /></label
+        ><label
+          >Até<input
+            required
+            type="number"
+            name="max"
+            value="50"
+            min="-1000000"
+            max="1000000"
+        /></label>
+      </div>
+      <div class="row">
+        <label><input type="checkbox" checked name="unique" />Não repetir</label
+        ><button>Sortear →</button>
+      </div>
+    </form>
+    <output aria-live="polite"></output>
+  </main>
+</html>
